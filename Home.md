@@ -1,3 +1,1 @@
-# Homepage
-
-![](https://github.com/unusualComplex/Vampirism/blob/master/icon.png)
+![](https://github.com/unusualComplex/Vampirism/blob/master/icon.png) **Vampirism**
